@@ -66,7 +66,7 @@ cc -O2 -o host_test engine/host_test.c engine/numi.c -lm && ./host_test numi.bin
 cd app && make ENGINE=real MODEL_C=../numi_model.c
 ```
 
-Pretrained weights are on Hugging Face (see the release notes).
+Pretrained weights: [huggingface.co/dennny123/numi](https://huggingface.co/dennny123/numi).
 
 ## License
 
