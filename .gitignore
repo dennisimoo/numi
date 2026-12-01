@@ -1,0 +1,14 @@
+.env
+data/
+raw/
+corpus*/
+ckpt/
+*.pt
+*.bin
+host_test
+app/build/
+app/toolchain/
+app/epsilon-src/
+app/*.nwa
+__pycache__/
+.venv/

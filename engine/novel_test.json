@@ -1,0 +1,12 @@
+[["how many seconds are in a day", 86400], ["a pizza has 8 slices and i eat 3, what fraction is left", 0.625],
+ ["3 apples cost 0.75 each, total?", 2.25], ["half of 250", 125], ["double 37", 74], ["how many minutes in 3.5 hours", 210],
+ ["sin 30", 0.5], ["log 1000", 3], ["area of a square with side 7", 49],
+ ["my phone is at 40% and loses 5% an hour, how many hours until dead", 8], ["which is bigger 3/4 or 0.7", 0.75], ["1+1", 2],
+ ["a shirt costs 25 and i have 100, how many can i buy", 4], ["what is 2 to the power of 10", 1024],
+ ["how far do i go walking 5 km/h for 90 minutes", 7.5], ["i ran 5 km in 25 minutes, whats my speed in km/h", 12],
+ ["a 12 pack of soda costs 6.60, price per can", 0.55], ["average speed if i drive 120 km in 1.5 hours", 80],
+ ["if 4 pencils cost 2.80 how much do 10 cost", 7], ["cos 60", 0.5], ["ln 1", 0], ["what is 15% of 80", 12],
+ ["a room is 4 m by 5 m, how much carpet do i need", 20], ["how many 45 minute lessons fit in 6 hours", 8],
+ ["convert 72 km/h to m/s", 20], ["triangle with base 10 and height 6, area?", 30], ["sqrt 2", 1.41],
+ ["a car uses 6 liters per 100 km, how much for 350 km", 21], ["i got 18 out of 24 on a quiz, what percent", 75],
+ ["a 60 dollar game is 25% off, new price", 45]]
